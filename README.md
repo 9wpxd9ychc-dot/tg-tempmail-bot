@@ -20,3 +20,4 @@ Telegram-бот для создания временных email через mail
 4. Создай KV `MAIL_SESSIONS` и вставь ID в `wrangler.toml`
 5. Вызови `setWebhook`
    
+.
